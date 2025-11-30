@@ -1,0 +1,12 @@
+# Add directories or file patterns to ignore during indexing (e.g. foo/ or *.csv)
+
+# Software Stack folders
+Software Stack_A1/
+Software Stack_A2/
+Software Stack_B1/
+Software Stack_B2/
+Software Stack_B3/
+Software Stack_C1/
+Software Stack_C2/
+Software Stack_C3/
+
